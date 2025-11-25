@@ -1,0 +1,399 @@
+
+{"data": [
+    {
+        "Rincian/Description": "Jumlah Penduduk",
+        "Satuan/Unit": "-",
+        "2022": 204762,
+        "2023": 207873,
+        "2024": 210937
+    },
+    {
+        "Rincian/Description": "Laju Pertumbuhan Penduduk",
+        "Satuan/Unit": "%",
+        "2022": 1.56,
+        "2023": 1.52,
+        "2024": 1.48
+    },
+    {
+        "Rincian/Description": "AHH (Angka Harapan Hidup)",
+        "Satuan/Unit": "tahun/years",
+        "2022": 71.41,
+        "2023": 71.42,
+        "2024": 73.13
+    },
+    {
+        "Rincian/Description": "Angka Melek Huruf Usia 15+",
+        "Satuan/Unit": "%",
+        "2022": "96.55",
+        "2023": "96.42",
+        "2024": "97.6"
+    },
+    {
+        "Rincian/Description": "TPAK ( Tingkat Partisipasi Angkatan Kerja )",
+        "Satuan/Unit": "%",
+        "2022": "69.10",
+        "2023": "71.93",
+        "2024": "75.53"
+    },
+    {
+        "Rincian/Description": "TPT ( Tingkat Pengangguran Terbuka )",
+        "Satuan/Unit": "%",
+        "2022": "2.74",
+        "2023": "2.69",
+        "2024": "2.71"
+    },
+    {
+        "Rincian/Description": "Penduduk Miskin",
+        "Satuan/Unit": "ribu/thousand",
+        "2022": "12.86",
+        "2023": "11.88",
+        "2024": "12.61",
+        "2025": "11.81"
+    },
+    {
+        "Rincian/Description": "Persentase Penduduk Miskin",
+        "Satuan/Unit": "%",
+        "2022": "6.13",
+        "2023": "5.53",
+        "2024": "5.73",
+        "2025": "5.27"
+    },
+    {
+        "Rincian/Description": "Garis Kemiskinan",
+        "Satuan/Unit": "Rp /kapita/bulan",
+        "2022": "519231",
+        "2023": "556342",
+        "2024": "597431",
+        "2025": "621290"
+    },
+    {
+        "Rincian/Description": "IPM ( Indeks Pembangunan Manusia )",
+        "Satuan/Unit": "-",
+        "2022": "67.88",
+        "2023": "68.43",
+        "2024": "69.27"
+    },
+    {
+        "Rincian/Description": "PDRB ( Produk Domestik Regional Bruto ) Harga Berlaku",
+        "Satuan/Unit": "triliun rupiah",
+        "2022": "40.06",
+        "2023": "42.54",
+        "2024": "40.54"
+    },
+    {
+        "Rincian/Description": "Laju Pertumbuhan Ekonomi",
+        "Satuan/Unit": "%",
+        "2022": "5.24",
+        "2023": "4.26",
+        "2024": "4.03"
+    },
+    {
+        "Rincian/Description": "Pertumbuhan Ekonomi",
+        "Satuan/Unit": "%",
+        "2022": "5.24",
+        "2023": "4.26",
+        "2024": "4.03"
+    },
+    {
+        "Rincian/Description": "PDRB ( Produk Domestik Regional Bruto ) Per Kapita Harga Berlaku",
+        "Satuan/Unit": "juta rupiah",
+        "2022": "195.65",
+        "2023": "204.64",
+        "2024": "192.21"
+    },
+    {
+        "Rincian/Description": "Inflasi Month-to-Month (M-to-M)",
+        "Satuan/Unit": "persen",
+        "Januari 2024": "0.08",
+        "Februari 2024": "-0.47",
+        "Maret 2024": "1.04",
+        "April 2024": "0.28",
+        "Mei 2024": "0.07",
+        "Juni 2024": "-0.20",
+        "Juli 2024": "0.44",
+        "Agustus 2024": "-0.08",
+        "September 2024": "-0.13",
+        "Oktober 2024": "0.17",
+        "November 2024": "-0.38",
+        "Desember 2024": "0.43",
+        "Januari 2025": "-0.93",
+        "Februari 2025": "-0.28",
+        "Maret 2025": "2.75",
+        "April 2025": "-0.05",
+        "Mei 2025": "-0.01",
+        "Juni 2025": "0.32",
+        "Juli 2025": "-0.02",
+        "Agustus 2025": "0.22",
+        "September 2025": "-0.36"
+    },
+    {
+        "Rincian/Description": "Inflasi Year-to-Date (Y-to-D)",
+        "Satuan/Unit": "persen",
+        "Januari 2024": "0.08",
+        "Februari 2024": "-0.39",
+        "Maret 2024": "0.65",
+        "April 2024": "0.93",
+        "Mei 2024": "1.00",
+        "Juni 2024": "0.80",
+        "Juli 2024": "1.25",
+        "Agustus 2024": "1.16",
+        "September 2024": "1.03",
+        "Oktober 2024": "1.20",
+        "November 2024": "0.81",
+        "Desember 2024": "1.25",
+        "Januari 2025": "-0.93",
+        "Februari 2025": "-1.21",
+        "Maret 2025": "1.51",
+        "April 2025": "1.46",
+        "Mei 2025": "1.45",
+        "Juni 2025": "1.78",
+        "Juli 2025": "1.76",
+        "Agustus 2025": "1.98",
+        "September 2025": "1.62"
+    },
+    {
+        "Rincian/Description": "Inflasi Year-on-Year (Y-to-Y)",
+        "Satuan/Unit": "persen",
+        "Januari 2024": "2.98",
+        "Februari 2024": "3.03",
+        "Maret 2024": "3.92",
+        "April 2024": "3.17",
+        "Mei 2024": "2.65",
+        "Juni 2024": "3.28",
+        "Juli 2024": "2.69",
+        "Agustus 2024": "1.84",
+        "September 2024": "2.24",
+        "Oktober 2024": "3.74",
+        "November 2024": "2.43",
+        "Desember 2024": "1.25",
+        "Januari 2025": "0.22",
+        "Februari 2025": "0.41",
+        "Maret 2025": "2.11",
+        "April 2025": "1.78",
+        "Mei 2025": "1.70",
+        "Juni 2025": "2.23",
+        "Juli 2025": "1.76",
+        "Agustus 2025": "2.07",
+        "September 2025": "1.84"
+    },
+    {
+        "Rincian/Description": "IHK ( Indeks Harga Konsumen ) 2023",
+        "Satuan/Unit": "indeks",
+        "Januari 2023": "103.03",
+        "Februari 2023": "102.49",
+        "Maret 2023": "102.68",
+        "April 2023": "103.71",
+        "Mei 2023": "104.31",
+        "Juni 2023": "103.47",
+        "Juli 2023": "104.52",
+        "Agustus 2023": "105.30",
+        "September 2023": "104.75",
+        "Oktober 2023": "103.41",
+        "November 2023": "104.33",
+        "Desember 2023": "106.01"
+    },
+    {
+        "Rincian/Description": "IHK ( Indeks Harga Konsumen ) 2024",
+        "Satuan/Unit": "indeks",
+        "Januari 2024": "106.10",
+        "Februari 2024": "105.60",
+        "Maret 2024": "106.70",
+        "April 2024": "107.00",
+        "Mei 2024": "107.07",
+        "Juni 2024": "106.86",
+        "Juli 2024": "107.33",
+        "Agustus 2024": "107.24",
+        "September 2024": "107.10",
+        "Oktober 2024": "107.28",
+        "November 2024": "106.87",
+        "Desember 2024": "107.33"
+    },
+    {
+        "Rincian/Description": "IHK ( Indeks Harga Konsumen ) 2025",
+        "Satuan/Unit": "indeks",
+        "Januari 2025": "106.33",
+        "Februari 2025": "106.03"
+    },
+    {
+        "Rincian/Description": "IKK ( Indeks Kemahalan Konstruksi )",
+        "Satuan/Unit": "",
+        "2021": "117.14",
+        "2022": "114.09",
+        "2023": "117.83",
+        "2024": "117.83"
+    },
+    {
+        "Rincian/Description": "Jumlah Sekolah SMP (Negeri)",
+        "Satuan/Unit": "",
+        "2021": "41",
+        "2022": "43",
+        "2023": "43",
+        "2024": "43"
+    },
+    {
+        "Rincian/Description": "Jumlah Sekolah SMP (Swasta)",
+        "Satuan/Unit": "",
+        "2021": "7",
+        "2022": "10",
+        "2023": "12",
+        "2024": "14"
+    },
+    {
+        "Rincian/Description": "Jumlah Sekolah SMP (Negeri+Swasta)",
+        "Satuan/Unit": "",
+        "2021": "48",
+        "2022": "53",
+        "2023": "55",
+        "2024": "57"
+    },
+    {
+        "Rincian/Description": "Jumlah Guru SMP (Negeri)",
+        "Satuan/Unit": "",
+        "2021": "593",
+        "2022": "631",
+        "2023": "640",
+        "2024": "647"
+    },
+    {
+        "Rincian/Description": "Jumlah Guru SMP (Swasta)",
+        "Satuan/Unit": "",
+        "2021": "76",
+        "2022": "90",
+        "2023": "106",
+        "2024": "135"
+    },
+    {
+        "Rincian/Description": "Jumlah Guru SMP (Negeri+Swasta)",
+        "Satuan/Unit": "",
+        "2021": "669",
+        "2022": "721",
+        "2023": "746",
+        "2024": "782"
+    },
+    {
+        "Rincian/Description": "Jumlah Murid SMP (Negeri)",
+        "Satuan/Unit": "",
+        "2021": "8117",
+        "2022": "7671",
+        "2023": "7703",
+        "2024": "7832"
+    },
+    {
+        "Rincian/Description": "Jumlah Murid SMP (Swasta)",
+        "Satuan/Unit": "",
+        "2021": "1063",
+        "2022": "1175",
+        "2023": "1380",
+        "2024": "1452"
+    },
+    {
+        "Rincian/Description": "Jumlah Murid SMP (Negeri+Swasta)",
+        "Satuan/Unit": "",
+        "2021": "9180",
+        "2022": "8846",
+        "2023": "9083",
+        "2024": "9284"
+    },
+    {
+        "Rincian/Description": "Jumlah Rumah Sakit Umum",
+        "Satuan/Unit": "unit",
+        "2021": "4",
+        "2022": "4",
+        "2023": "4",
+        "2024": "4"
+    },
+    {
+        "Rincian/Description": "Jumlah Rumah Sakit Khusus",
+        "Satuan/Unit": "unit",
+        "2021": "-",
+        "2022": "-",
+        "2023": "-",
+        "2024": "-"
+    },
+    {
+        "Rincian/Description": "Jumlah Puskesmas Rawat Inap",
+        "Satuan/Unit": "unit",
+        "2021": "-",
+        "2022": "-",
+        "2023": "6",
+        "2024": "3"
+    },
+    {
+        "Rincian/Description": "Jumlah Puskesmas Non Rawat Inap",
+        "Satuan/Unit": "unit",
+        "2021": "17",
+        "2022": "17",
+        "2023": "12",
+        "2024": "15"
+    },
+    {
+        "Rincian/Description": "Jumlah Klinik Pratama",
+        "Satuan/Unit": "unit",
+        "2021": "8",
+        "2022": "12",
+        "2023": "13",
+        "2024": "14"
+    },
+    {
+        "Rincian/Description": "Jumlah Posyandu",
+        "Satuan/Unit": "unit",
+        "2021": "235",
+        "2022": "235",
+        "2023": "235",
+        "2024": "266"
+    },
+    {
+        "Rincian/Description": "Pertumbuhan Ekonomi (q-to-q)",
+        "Satuan/Unit": "Persen",
+        "2025 Triwulan I": "-3.27",
+        "2025 Triwulan II": "2.17"
+    },
+    {
+        "Rincian/Description": "Pertumbuhan Ekonomi (y-to-y)",
+        "Satuan/Unit": "Persen",
+        "2024 Triwulan I": "4.90",
+        "2025 Triwulan I": "3.55",
+        "2025 Triwulan II": "3.62"
+    },
+    {
+    "Rincian/Description": "PDRB ( Produk Domestik Regional Bruto ) Triwulanan Atas Dasar Harga Berlaku Kabupaten Nunukan",
+    "Satuan/Unit": "milyar rupiah",
+    "2022 Triwulan I": "8041.10",
+    "2022 Triwulan II": "9734.49",
+    "2022 Triwulan III": "10739.54",
+    "2022 Triwulan IV": "11547.39",
+    "2023 Triwulan I": "11341.30",
+    "2023 Triwulan II": "10772.27",
+    "2023 Triwulan III": "10417.04",
+    "2023 Triwulan IV": "10007.87",
+    "2024 Triwulan I": "9735.59",
+    "2024 Triwulan II": "9965.53",
+    "2024 Triwulan III": "1302.66",
+    "2024 Triwulan IV": "1539.60",
+    "2025 Triwulan I": "10345.91",
+    "2025 Triwulan II": "-",
+    "2025 Triwulan III": "-",
+    "2025 Triwulan IV": "-"
+    },
+    {
+    "Rincian/Description": "PDRB  ( Produk Domestik Regional Bruto ) Triwulanan Menurut Kabupaten/Kota Atas Dasar Harga Konstan 2010 Provinsi Kalimantan Utara",
+    "Satuan/Unit": "milyar rupiah",
+    "2022 Triwulan I": "4155.52",
+    "2022 Triwulan II": "4255.64",
+    "2022 Triwulan III": "4349.37",
+    "2022 Triwulan IV": "4438.69",
+    "2023 Triwulan I": "4358.91",
+    "2023 Triwulan II": "4439.61",
+    "2023 Triwulan III": "4535.74",
+    "2023 Triwulan IV": "4597.53",
+    "2024 Triwulan I": "4505.14",
+    "2024 Triwulan II": "4599.45",
+    "2024 Triwulan III": "4727.02",
+    "2024 Triwulan IV": "4822.96",
+    "2025 Triwulan I": "4665.25",
+    "2025 Triwulan II": "-",
+    "2025 Triwulan III": "-",
+    "2025 Triwulan IV": "-"
+    }
+]   
+}
